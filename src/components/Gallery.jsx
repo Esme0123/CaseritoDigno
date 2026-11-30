@@ -199,6 +199,14 @@ export default function Gallery() {
           onOpen={setLightboxIndex}
         />
 
+        <video
+          src="/galeria/video.mp4"
+          controls
+          preload="none"
+          playsInline
+          className="mx-auto mt-10 w-full max-w-3xl rounded-3xl shadow-xl"
+        />
+
         <div className="mx-auto mt-6 flex max-w-2xl flex-col items-center gap-2 text-center">
           <p className="text-xs leading-relaxed text-muted">
             Pasa el cursor sobre una postal del abanico para separar las fotos, o toca dos veces en
